@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class=" bg-slate-800">
+    <section class="max-w-md min-h-screen mx-auto py-6 bg-gray-200">
+        <header>
+            <nav class="flex justify-center items-center ">
+                <div class="relative flex justify-center items-center w-9/12 mt-20 ">
+                    <img class="absolute w-40" src="assets/bg.png">
+                    <img class="absolute w-10 -mt-15" src="assets/Group.png">
+                </div>
+            </nav>
+        </header>
+
+        <!-- login section -->
+        <div class="ml-6 mr-8 ">
+            <div class="flex-col  lg:flex-row-reverse">
+                <div class="text-center lg:text-left">
+                </div>
+                <div class=" bg-base-100 rounded-xl shadow-2xl">
+                    <div class="card-body ">
+                        <fieldset class="">
+                            <label class=" text-bold">Mobile Number</label><br>
+
+                            <input value="01346678901" id="Acount-number" type="number"
+                                class="input mt-2 mb-4 focus:outline-none bg-slate-100 rounded-2xl"
+                                placeholder="Enter your number" /><br>
+                            <label class="">4 Digit PIN</label><br>
+                            <input value="1234" id="pin" type="password"
+                                class="input mt-2 focus:outline-none bg-slate-100 rounded-2xl"
+                                placeholder="Enter 4 Digit PIN" />
+                            <button id="login-btn"
+                                class="input pl-32 mt-5 font-bold text-white bg-blue-700 focus:outline-none rounded-2xl cursor-pointer">Login</button>
+
+
+                        </fieldset>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src=script/login.js></script>
+</body>
+
+</html>

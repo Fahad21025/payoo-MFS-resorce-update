@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class=" bg-slate-800">
+    <section class="max-w-md bg-slate-50 min-h-screen mx-auto py-6 bg-gray-200">
+        <header>
+            <nav class="flex justify-around items-center">
+
+                <img class="w-12" src="assets/Group.png">
+                <div>
+                    <h1 class="font-bold mb-1">$<span id="main-balance">4500</span> </h1>
+                    <p class="text-gray-600 border rounded p-1 cursor-pointer">Available balance</p>
+                </div>
+                <button class="text-gray-600 bg-white p-2 rounded cursor-pointer">Logout</button>
+
+            </nav>
+            <hr class="mt-5 mb-10">
+            <section>
+                <div class="pl-6 pr-6 mb-4">
+                    <h1 class="font-bold text-[20px]">🔥 Welcome to Payooo!</h1>
+                    <p>Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 ml-6 mr-6">
+                    <div id="addMony-btn" class="border-1 w solid p-4  cursor-pointer rounded-md">
+                        <img class="mx-auto w-9" src="assets/wallet1.png">
+                        <p class="text-center">Add Mony</p>
+                    </div>
+                    <div id="cashOut-btn" class="border-1 w solid p-4  cursor-pointer rounded-md">
+                        <img class="mx-auto w-9" src="assets/send1.png">
+                        <p class="text-center">Cash out</p>
+                    </div>
+                    <div class="border-1 w solid p-4  cursor-pointer rounded-md">
+                        <img class="mx-auto w-9" src="assets/money1.png">
+                        <p class="text-center">Transfer Mony</p>
+                    </div>
+                    <div class="border-1 w solid p-4  cursor-pointer rounded-md">
+                        <img class="mx-auto w-9" src="assets/bonus1.png">
+                        <p class="text-center">Get Bonus</p>
+                    </div>
+                    <div class="border-1 w solid p-4  cursor-pointer rounded-md">
+                        <img class="mx-auto w-9" src="assets/purse1.png">
+                        <p class="text-center">Pay Bill</p>
+                    </div>
+                    <div id="Transaction-History" class="border-1 w solid p-4  cursor-pointer rounded-md">
+                        <img class="mx-auto w-9" src="assets/transaction1.png">
+                        <p class="text-center">Transaction History</p>
+                    </div>
+                </div>
+            </section>
+
+            <!--  addMony  -->
+            <section id="addMony-container">
+                <div>
+                    <h1 class="mt-6 mb-3 ml-6 font-bold">Add Mony</h1>
+                    <div class="ml-6 mr-8 ">
+                        <div class="flex-col  lg:flex-row-reverse">
+                            <div class="text-center lg:text-left">
+                            </div>
+                            <div class=" bg-base-100 rounded-xl shadow-2xl">
+                                <div class="card-body ">
+
+                                    <fieldset class="">
+                                        <legend class="fieldset-legend">Select A Bank</legend>
+                                        <select
+                                            class="select input mt-2 mb-4 focus:outline-none bg-slate-100 rounded-2xl">
+                                            <option disabled selected>Select Bank</option>
+                                            <option value="Bkash">Bkash</option>
+                                            <option value="Nagad">Nagad</option>
+                                            <option value="Rocket">Rocket</option>
+                                        </select>
+
+                                        <label class=" text-bold">Bank Acount Number</label><br>
+                                        <input id="Acount-number" type="number"
+                                            class="input mt-2 mb-4 focus:outline-none bg-slate-100 rounded-2xl"
+                                            placeholder="Enter 11 digit acount number" /><br>
+
+
+                                        <label class=" text-bold">Amount to add</label><br>
+                                        <input id="add-amount" type="number"
+                                            class="input mt-2 mb-4 focus:outline-none bg-slate-100 rounded-2xl"
+                                            placeholder="Add amount to withdraw" /><br>
+                                        <form>
+                                            <label class="">4 Digit PIN</label><br>
+                                            <input value="1234" id="pin" type="password"
+                                                class="input mt-2 focus:outline-none bg-slate-100 rounded-2xl"
+                                                placeholder="Enter 4 Digit PIN" />.
+
+                                        </form>
+
+                                        <button id="addMonyBtn"
+                                            class="input pl-32 mt-5 font-bold text-white bg-blue-700 focus:outline-none rounded-2xl cursor-pointer">Add
+                                            Money</button>
+                                    </fieldset>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </header>
+        <section id="cashOut-Section" class="">
+            <section class="max-w-md bg-slate-50  mx-auto py-6 bg-gray-200">
+                <div>
+                    <h1 class=" mb-3 ml-6 font-bold">Transfer mony </h1>
+                    <div class="ml-6 mr-8 ">
+                        <div class="flex-col  lg:flex-row-reverse">
+                            <div class="text-center lg:text-left">
+                            </div>
+                            <div class=" bg-base-100 rounded-xl shadow-2xl">
+                                <div class="card-body ">
+
+                                    <fieldset class="">
+                                        <label class=" text-bold">Bank Acount Number</label><br>
+                                        <input id="AcountNumber" type="number"
+                                            class="input mt-2 mb-4 focus:outline-none bg-slate-100 rounded-2xl"
+                                            placeholder="Enter 11 digit acount number" /><br>
+
+                                        <label class=" text-bold">Amount to add</label><br>
+                                        <input id="withdraw-amount" type="number"
+                                            class="input mt-2 mb-4 focus:outline-none bg-slate-100 rounded-2xl"
+                                            placeholder="Add amount to withdraw" /><br>
+
+                                        <label class="">4 Digit PIN</label><br>
+                                        <input id="cashOutPin" type="password"
+                                            class="input mt-2 focus:outline-none bg-slate-100 rounded-2xl"
+                                            placeholder="Enter 4 Digit PIN" />
+
+                                        <button type="button" id="cashOutBtn"
+                                            class="input pl-32 mt-5 font-bold text-white bg-blue-700 focus:outline-none rounded-2xl cursor-pointer">withdraw
+                                            Money</button>
+
+                                    </fieldset>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </section>
+
+        <section id="Transaction-Container">
+            
+                <h1 class="font-bold  text-center text-[30px] bg-red-500 mt-3">Transaction History</h1>
+         
+        </section>
+
+
+
+
+    </section>
+
+
+    <!-- cash out -->
+
+    <script src="toggle.js"></script>
+    <script src="functionWoork.js"></script>
+    <script src="addMony.js"></script>
+    <script src="cashOut.js"></script>
+    <script src="TransactionHistory.js"></script>
+</body>
+
+</html>
