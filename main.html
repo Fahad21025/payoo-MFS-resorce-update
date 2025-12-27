@@ -49,7 +49,7 @@
                         <img class="mx-auto w-9" src="assets/purse1.png">
                         <p class="text-center">Pay Bill</p>
                     </div>
-                    <div id="Transaction-History" class="border-1 w solid p-4  cursor-pointer rounded-md">
+                    <div id="Transaction-HistoryBtn" class="border-1 w solid p-4  cursor-pointer rounded-md">
                         <img class="mx-auto w-9" src="assets/transaction1.png">
                         <p class="text-center">Transaction History</p>
                     </div>
@@ -78,13 +78,13 @@
                                         </select>
 
                                         <label class=" text-bold">Bank Acount Number</label><br>
-                                        <input id="Acount-number" type="number"
+                                        <input value = "76479876543" id="Acount-number" type="number"
                                             class="input mt-2 mb-4 focus:outline-none bg-slate-100 rounded-2xl"
                                             placeholder="Enter 11 digit acount number" /><br>
 
 
                                         <label class=" text-bold">Amount to add</label><br>
-                                        <input id="add-amount" type="number"
+                                        <input value = "764" id="add-amount" type="number"
                                             class="input mt-2 mb-4 focus:outline-none bg-slate-100 rounded-2xl"
                                             placeholder="Add amount to withdraw" /><br>
                                         <form>
@@ -149,9 +149,11 @@
         </section>
 
         <section id="Transaction-Container">
-            
-                <h1 class="font-bold  text-center text-[30px] bg-red-500 mt-3">Transaction History</h1>
-         
+
+            <h1 class="font-bold  text-center text-[30px] bg-red-500 mt-3">Transaction History</h1>
+            <div class = "" id="Transaction-History" >
+
+            </div>
         </section>
 
 

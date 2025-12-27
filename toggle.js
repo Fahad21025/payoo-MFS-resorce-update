@@ -12,11 +12,7 @@ handleToggle("cashOut-Section","block");
 handleToggle("Transaction-Container","none");
 })
 
-document.getElementById("Transaction-History").addEventListener('click', function(){
-handleToggle("addMony-container","none");
-handleToggle("cashOut-Section","none");
-handleToggle("Transaction-Container","block");
-})
+
 
 
 function handleToggle(id, status){
